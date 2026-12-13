@@ -9,4 +9,4 @@ The only metformin product in the cohort: **RxNorm 860975**, 24 HR metformin hyd
 
 Non-initiators: eligible patients with no 860975 prescription on or before their own index date. Those who start metformin later are censored at that date.
 
-E2 uses information from the first prescription record only (dispenses recorded on it), not from later follow-up, so it does not introduce immortal time.
+E2 is biased by design: the number of dispenses is stored on the first prescription record, but dispenses accrue after the index date, so a patient who stops or dies early has fewer. E2 therefore uses post-index information and is kept as a sensitivity analysis only (amendment of 2026-12-13).
