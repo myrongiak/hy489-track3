@@ -278,13 +278,13 @@ The elements a script can produce, and what a real rule would still need:
 
 ## 10. A real data access policy
 
-### Whose policy, and why this one
+**Whose policy, and why this one**
 
 We appraise the access regime of **Findata**, the Finnish Social and Health Data Permit Authority. It grants permits for the secondary use of social and health register data under the Act on the Secondary Use of Health and Social Data (552/2019), in particular when data from several controllers are combined ([Suomi.fi service description](https://www.suomi.fi/services/data-permit-for-secondary-use-social-and-health-register-data-the-national-institute-for-health-and-welfare-thl/b71ed78b-d3ab-4ae8-b49d-2831701a81bb)). It is the closest existing thing to an EHDS health data access body, and the same situation as our study: records from several providers, combined for research, under a permit instead of consent.
 
 We apply Week 10's ranking of controls (slide 7.1) row by row, asking three things: does the policy **have** the control (it is built in and enforced), does it only **assert** it (it is a rule or a promise that relies on someone's behaviour), and does the control need **continuous attention** to keep working.
 
-### Week 10's ranking applied
+**Week 10's ranking applied**
 
 | Control (Week 10 rank) | Findata | Has / asserts | Needs continuous attention? |
 |---|---|---|---|
@@ -297,7 +297,7 @@ We apply Week 10's ranking of controls (slide 7.1) row by row, asking three thin
 | **Training and attestation** (low) | Users of the related Statistics Finland environment sign a pledge of secrecy, and a breach can shut down the connection for the researcher or the whole organisation ([Statistics Finland rules](https://stat.fi/static/media/uploads/tup_en/mikroaineistot/tilastokeskuksen_tutkijapalveluiden_saannot_en.pdf)). | **Asserts.** Necessary, and Week 10's point stands: almost every inappropriate access was by trained staff. | Low effort, low value. |
 | **End of the project** | Findata "removes the data after the permit expires" ([Findata presentation](https://www.ehalsomyndigheten.se/globalassets/ehm/3_om-oss/sa-jobbar-vi-med-e-halsa/finland_findata.pdf)). | **Has**, because the data never left Kapseli. | Low: it follows from the environment. |
 
-### What this means
+**What this means**
 
 **What it has.** The two highest-value controls that can be built: the data stay inside an audited environment, and nothing leaves without an output check. This is what our own R1 asks for in 7.3 to 7.6, and it is why a study like ours could get a permit: exact dates are acceptable because the setting is strong (Week 10, slide 2.8).
 
@@ -309,7 +309,7 @@ We apply Week 10's ranking of controls (slide 7.1) row by row, asking three thin
 
 **Comparison with our study.** Our R1 relies on the same two strong controls (a controller-operated environment and output checking) and adds a cumulative register. As we actually worked, on synthetic data in a public GitHub repository, we had none of them, which is acceptable only because no real person is in the data.
 
-### Sources (accessed 13 December 2026)
+**Sources (accessed 13 December 2026)**
 
 - Suomi.fi, *Data permit for secondary use of social and health register data*.
 - University of Eastern Finland library, *Act on the Secondary Use of Health and Social Data* (two pages).

@@ -33,7 +33,6 @@ Every number in the report is in a file in `outputs/`.
 | `analysis.py` | WP3: naive and adjusted estimates, controls, sensitivity, immortal-time demonstration |
 | `r2_label.py` | R2: computed dataset description and quality label |
 | `outputs/` | every table and figure in the report, as written by the code |
-| `report_wp1.md`, `report_wp2.md` | the work packages' report sections, merged into `REPORT.md` |
 | `R1_governance.md` | R1 governance (report section 7) |
 | `R2_description_label_permit.md` | R2 description, label and permit (report section 8) |
 | `R3_Classification.md` | R3 classification (report section 9) |
