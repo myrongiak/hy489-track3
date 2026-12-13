@@ -2,6 +2,8 @@
 
 An observational study, planned as a target trial and committed before any outcome was computed: does starting metformin change body weight, compared with similar patients who did not start it, in the synthetic Lab 1 cohort?
 
+**Repository:** https://github.com/myrongiak/hy489-track3 (Group B: Nikiforos Chairetis, Myron Giakoumakis, Michail Chachlioutakis)
+
 **Where things are.** This repository is a fork of the course repository. The whole project lives in this folder, `track3/`; the data is the course's single copy in `../labs/lab01/data/`, read by relative path. The git history, which dates the protocol commit, is at the repository root (`../.git`). Run `check_project.py` on this folder.
 
 ## Reproduce
